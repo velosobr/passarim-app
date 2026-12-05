@@ -28,7 +28,7 @@ maplibreCompose = "0.20.0"
 # versões diferentes, a parte nativa não acha as próprias funções e o app cai ao abrir o mapa do Detalhe.
 maplibreNativeFfi = "0.202610.0"
 ktlint = "14.2.0"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 junit4 = "4.13.2"
 robolectric = "4.18.1"
 aboutlibraries = "15.3.0"
